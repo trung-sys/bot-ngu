@@ -1,0 +1,15 @@
+{
+  "admin_id": 8371695464,
+  "bot_token": "7289720606:AAHrTsmbAJviLQhw9GPRuSJ5UYkCEfrspkM",
+  "log_group_id": 8371695464,
+  "start_video_path": "",
+  "vietqr_bank_name": "ACB",
+  "vietqr_bank_id": "acb",
+  "vietqr_stk": "47852577",
+  "vietqr_ctk": "HO THI KHANH DUONG",
+  "vietqr_template": "compact2",
+  "bank_v3_name": "ACB",
+  "bank_v3_token": "GJÍDSFÈQ",
+  "poll_interval": 10000000000000000,
+  "auto_bank_api_text": "FDSFAÈ"
+}
